@@ -1,0 +1,3 @@
+{"kind":"started"}
+{"kind":"output_delta","payload":{"text":"Local mock work started."}}
+{"kind":"failed","payload":{"message":"Intentional mock failure."}}

@@ -1,0 +1,11 @@
+/target/
+
+# Local product specifications and development prompts
+/AGENTS.md
+/docs/
+/prompts/
+
+# Local tools and machine configuration
+/.agents/
+/.codex/
+/.aws/
